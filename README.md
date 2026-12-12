@@ -22,7 +22,10 @@ Run the structured requirement audit with `python scripts/run_rag_demo.py` after
 | Nam Nguyen       | @bnam2103     |   Implemented FAISS retrieval, caching, batching, API reliability improvements, and supported benchmark evaluation and validation.|
 | Shahreen Chowdhury| @ShahreenC   |   Conducted benchmark evaluation research, developed a validation script to compare Baseline and Agent requirement IDs, and supported benchmark testing and troubleshooting.| 
 | Meryum Sohail    | @MeryumSohail |    TBA                                                                      |
-| Garima Chauhan   | @garimac921   |    TBA                                                                      |
+| Garima Chauhan   | @garimac921   |  • Co-built the 50-requirement ground-truth benchmark with seeded compliance gaps (28 Meets, 10 Partial, 12 Gap) across 44 NPR 7150.2D clauses, used as the team's evaluation set
+• Co-Built the precision/recall evaluation harness for clause retrieval and gap detection on the first deterministic RAG pipeline
+• Generated the full JSON and Markdown gap reports after caching and batching were integrated; the final pipeline retrieved the correct clause for 50 of 50 requirements and matched the expert verdict on 37 of 50 (74%)
+• Co-Led qualitative error analysis of the 13 misclassified requirements: all were reasoning errors on the Partial boundary, not retrieval misses, and 5 wrongly passed a requirement as fully compliant                                                                      |
 
 ---
 
