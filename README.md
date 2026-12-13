@@ -1,5 +1,8 @@
 # Aerospace 1C - Compliance Copilot
+Break Through Tech AI Studio | Fall 2026
+An AI-powered first-pass software compliance auditing system that evaluates software requirements against NASA NPR 7150.2D and provides supporting regulatory evidence for each verdict.
 
+[Live Application Demo](https://breakthroughtech-compliance-copilot.vercel.app/)
 
 ## Tool-calling agent
 
@@ -28,11 +31,11 @@ Run the structured requirement audit with `python scripts/run_rag_demo.py` after
 
 ## 🎯 **Project Highlights**
 
-
-- Developed a machine learning model using `[model type/technique]` to address `[challenge project task]`.
-- Achieved `[key metric or result]`, demonstrating `[value or impact]` for `[host company]`.
-- Generated actionable insights to inform business decisions at `[host company or stakeholders]`.
-- Implemented `[specific methodology]` to address industry constraints or expectations.
+- Developed an AI-powered compliance auditing system using Retrieval-Augmented Generation (RAG) and a tool-calling agent to evaluate software requirements against NASA NPR 7150.2D.
+- Extracted, cleaned, and indexed 130 mandatory regulatory clauses and developed a benchmark of 50 synthetic software requirements.
+- Achieved 100% clause retrieval accuracy, 96% citation accuracy, 74% compliance verdict accuracy, and a gap detection F1-score of 0.81 using Qwen3-4B.
+- Implemented source-grounded citations, structured output validation, caching, batching, and benchmark validation to improve system reliability and transparency.
+- Developed and deployed a full-stack web application using Next.js, FastAPI, PostgreSQL, and Vercel, supported by 325 automated tests.
 
 ---
 
@@ -40,11 +43,18 @@ Run the structured requirement audit with `python scripts/run_rag_demo.py` after
 
 **Provide step-by-step instructions so someone else can run your code and reproduce your results. Depending on your setup, include:**
 
-* How to clone the repository
-* How to install dependencies
-* How to set up the environment
-* How to access the dataset(s)
-* How to run the notebook or scripts
+* Live Application
+
+[Launch Compliance Copilot](https://breakthroughtech-compliance-copilot.vercel.app/)
+
+To perform an audit:
+* Enter a software requirement or select an existing example.
+* Run the compliance audit.
+* Review the compliance verdict and supporting reasoning.
+* Examine the cited NASA regulatory clause.
+* Download the audit report or revisit previous audits through the History page.
+
+The hosted application uses Claude Haiku 5.5, while the reported final benchmark results were measured using Qwen3-4B. Local execution with Qwen3 is also supported without an API key.
 
 ---
 
@@ -52,20 +62,27 @@ Run the structured requirement audit with `python scripts/run_rag_demo.py` after
 
 **Describe:**
 
-- How this project is connected to the Break Through Tech AI Program
-- Your AI Studio host company and the project objective and scope
-- The real-world significance of the problem and the potential impact of your work
+Compliance Copilot was developed by the Aerospace 1C team as part of the Fall 2026 Break Through Tech AI Studio program.
+
+Software compliance auditing in aerospace requires experienced engineers to manually review software requirements against regulatory standards. This process can be time-consuming, difficult to scale, and dependent on the availability of experienced reviewers. In safety-critical environments, overlooked compliance gaps can also introduce significant risks.
+
+Our objective was to develop an AI-powered system that automates the first pass of software compliance auditing against NASA NPR 7150.2D. The system retrieves relevant regulatory clauses, evaluates software requirements, and classifies them as Meets, Partial, or Gap while providing supporting evidence.
+
+Compliance Copilot consists of four main components:
+
+Regulatory Clause Library: A structured collection of 130 mandatory NASA software engineering requirements.
+
+Semantic Search: An embedding-based retrieval system that identifies relevant clauses based on meaning rather than exact keywords.
+
+AI Auditor: A RAG baseline and tool-calling agent that evaluate requirements and generate evidence-based compliance verdicts.
+
+Web Application: An interactive browser-based platform that allows users to submit requirements, review findings, access regulatory citations, and revisit previous audits.
+
+The system aims to reduce manual review efforts, improve consistency, and help engineers identify potential compliance gaps earlier in development. It is designed to assist human reviewers rather than replace professional compliance assessments.
 
 ---
 
-## 📊 **Data Exploration**
-
-**You might consider describing the following (as applicable):**
-
-* The dataset(s) used: origin, format, size, type of data
-* Data exploration and preprocessing approaches
-* Insights from your Exploratory Data Analysis (EDA)
-* Challenges and assumptions when working with the dataset(s)
+ like ""
 
 **Potential visualizations to include:**
 
