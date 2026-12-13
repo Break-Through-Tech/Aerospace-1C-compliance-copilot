@@ -41,10 +41,6 @@ Run the structured requirement audit with `python scripts/run_rag_demo.py` after
 
 ## 👩🏽‍💻 **Setup and Installation**
 
-**Provide step-by-step instructions so someone else can run your code and reproduce your results. Depending on your setup, include:**
-
-* Live Application
-
 [Launch Compliance Copilot](https://breakthroughtech-compliance-copilot.vercel.app/)
 
 To perform an audit:
