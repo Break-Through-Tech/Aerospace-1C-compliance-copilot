@@ -32,31 +32,163 @@ Run the structured requirement audit with `python scripts/run_rag_demo.py` after
 ## 🎯 **Project Highlights**
 
 - Developed an AI-powered compliance auditing system using Retrieval-Augmented Generation (RAG) and a tool-calling agent to evaluate software requirements against NASA NPR 7150.2D.
-- Extracted, cleaned, and indexed 130 mandatory regulatory clauses and developed a benchmark of 50 synthetic software requirements.
-- Achieved 100% clause retrieval accuracy, 96% citation accuracy, 74% compliance verdict accuracy, and a gap detection F1-score of 0.81 using Qwen3-4B.
-- Implemented source-grounded citations, structured output validation, caching, batching, and benchmark validation to improve system reliability and transparency.
-- Developed and deployed a full-stack web application using Next.js, FastAPI, PostgreSQL, and Vercel, supported by 325 automated tests.
+- Extracted and indexed 130 mandatory regulatory clauses and developed a labeled benchmark of 50 synthetic software requirements.
+- Achieved 100% clause retrieval accuracy, 96% citation accuracy, 74% compliance verdict accuracy, and a gap detection F1-score of 0.81.
+- Implemented source-grounded citations, structured output validation, caching, and batching to support reliable and transparent compliance assessments.
+- Developed a full-stack web application that allows users to submit requirements, review compliance findings, examine regulatory evidence, and access previous audits.
 
 ---
 
 ## 👩🏽‍💻 **Setup and Installation**
 
+# **Live Application**
+
+Access the deployed application here:
+
 [Launch Compliance Copilot](https://breakthroughtech-compliance-copilot.vercel.app/)
 
-To perform an audit:
+To perform a compliance audit:
+
 * Enter a software requirement or select an existing example.
 * Run the compliance audit.
 * Review the compliance verdict and supporting reasoning.
 * Examine the cited NASA regulatory clause.
 * Download the audit report or revisit previous audits through the History page.
 
-The hosted application uses Claude Haiku 5.5, while the reported final benchmark results were measured using Qwen3-4B. Local execution with Qwen3 is also supported without an API key.
+# **Local Installation**
+
+**Prerequisites**
+- Python 3.10 or newer
+- Git
+- pip package manager
+- GPU recommended for local model inference, although CPU execution is supported.
+
+Step 1: Clone the repository
+
+git clone https://github.com/Break-Through-Tech/Aerospace-1C-compliance-copilot.git
+
+Navigate to the repository:
+
+cd Aerospace-1C-compliance-copilot
+
+Step 2: Set up the environment
+
+Create a virtual environment:
+
+python -m venv .venv-rag
+
+Activate the environment on macOS or Linux:
+
+source .venv-rag/bin/activate
+
+For Windows Command Prompt:
+
+.venv-rag\Scripts\activate.bat
+
+Step 3: Install dependencies
+
+pip install -r requirements.txt
+
+The first local execution downloads the required MiniLM and Qwen3-4B-Instruct-2507 model weights. Approximately 8 GB of model weights are required.
+
+Local execution does not require an API key.
+
+Step 4: Access the datasets
+
+The original regulatory document is publicly available through NASA:
+
+NASA NPR 7150.2D Software Engineering Requirements
+
+The prepared regulatory data and synthetic benchmark resources are available in the repository's data directory.
+
+The structured regulatory reference file is available at data/benchmark/clauses.json.
+
+Step 5: Run the RAG baseline
+
+python scripts/run_rag_demo.py
+
+To evaluate the complete benchmark:
+
+python scripts/run_rag_demo.py --all --output outputs/rag/new-audit-results.json
+
+To summarize the evaluation results:
+
+python scripts/summarize_rag_run.py outputs/rag/new-audit-results.json
+
+Step 6: Run the tool-calling agent
+
+python scripts/run_agent_demo.py
+
+To evaluate the complete benchmark using the agent:
+
+python scripts/run_agent_demo.py --all --output outputs/agent/new-audit-results.json
+
+To summarize the agent results:
+
+python scripts/summarize_rag_run.py outputs/agent/new-audit-results.json
+
+Step 7: Run the demonstration notebooks
+
+The following notebooks demonstrate the two auditing approaches:
+
+RAG Audit Demo
+
+Agent Audit Demo
+
+Open the notebooks using Jupyter Notebook or Google Colab and follow their setup instructions. A GPU runtime is recommended for fresh model inference.
+
+The notebooks also provide access to previously saved evaluation results. Live execution in Google Colab has not been independently verified.
+
+Repository Structure
+
+Directory or File
+
+Description
+
+compliance_copilot/
+
+Core compliance auditing, retrieval, generation, and agent implementation.
+
+data/
+
+Regulatory source data and benchmark resources.
+
+docs/
+
+Technical documentation, evaluation findings, and implementation instructions.
+
+notebooks/
+
+Interactive demonstration notebooks.
+
+outputs/
+
+Generated audit results and evaluation reports.
+
+research/
+
+Project research resources.
+
+scripts/
+
+Scripts for running and evaluating the auditing pipelines.
+
+tests/
+
+Automated testing resources.
+
+requirements.txt
+
+Required Python dependencies.
+
+Additional setup and implementation details:
+
+- RAG Pipeline Documentation
+- Tool-Calling Agent Documentation
 
 ---
 
 ## 🏗️ **Project Overview**
-
-**Describe:**
 
 Compliance Copilot was developed by the Aerospace 1C team as part of the Fall 2026 Break Through Tech AI Studio program.
 
