@@ -22,7 +22,7 @@ Run the structured requirement audit with `python scripts/run_rag_demo.py` after
 
 | Name             | GitHub Handle | Contribution                                                             |
 |------------------|---------------|--------------------------------------------------------------------------|
-| Alan Guo         | @weihaog1     |   TBA                                                                       |
+| Alan Guo         | @weihaog1     | Built the RAG audit pipeline and tool-calling compliance agent, implemented benchmark validation and citation verification, and developed and deployed the full-stack Compliance Copilot web application with interactive audits, source citations, audit history, and downloadable reports. |
 | Nam Nguyen       | @bnam2103     |   Parsed NASA NPR 7150.2 into structured clause chunks. Implemented FAISS retrieval, caching, batching, API reliability improvements, and supported benchmark evaluation and validation.|
 | Shahreen Chowdhury| @ShahreenC   |   Conducted benchmark evaluation research, developed a validation script to compare Baseline and Agent requirement IDs, and supported benchmark testing and troubleshooting.| 
 | Meryum Sohail    | @MeryumSohail |    TBA                                                                      |
