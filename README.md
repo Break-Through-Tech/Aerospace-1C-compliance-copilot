@@ -32,11 +32,10 @@ Run the structured requirement audit with `python scripts/run_rag_demo.py` after
 
 ## 🎯 **Project Highlights**
 
-- Developed an AI-powered compliance auditing system using Retrieval-Augmented Generation (RAG) and a tool-calling agent to evaluate software requirements against NASA NPR 7150.2D.
-- Extracted and indexed 130 mandatory regulatory clauses and developed a labeled benchmark of 50 synthetic software requirements.
-- Achieved 100% clause retrieval accuracy, 96% citation accuracy, 74% compliance verdict accuracy, and a gap detection F1-score of 0.81.
-- Implemented source-grounded citations, structured output validation, caching, and batching to support reliable and transparent compliance assessments.
-- Developed a full-stack web application that allows users to submit requirements, review compliance findings, examine regulatory evidence, and access previous audits.
+- Developed a compliance auditing system using Retrieval-Augmented Generation (RAG) and a tool-calling agent.
+- Processed 130 NASA regulatory clauses and developed a benchmark of 50 synthetic software requirements.
+- Achieved 100% clause retrieval accuracy, 96% citation accuracy, 74% verdict accuracy, and a gap detection F1-score of 0.81.
+- Deployed a full-stack web application that provides compliance verdicts, regulatory citations, and downloadable audit reports.
 
 ---
 
