@@ -43,7 +43,7 @@ Run the structured requirement audit with `python scripts/run_rag_demo.py` after
 
 [Launch Compliance Copilot](https://breakthroughtech-compliance-copilot.vercel.app/)
 
-**Local Setup**
+# **Local Setup**
 
 Requirements: Python 3.10 or newer, Git, and pip. A GPU is recommended for local model inference.
 
@@ -79,7 +79,7 @@ python scripts/run_rag_demo.py
 
 python scripts/run_agent_demo.py
 
-**Demonstration Notebooks**
+# **Demonstration Notebooks**
 
 Open the following notebooks in Jupyter and follow their setup instructions:
 
