@@ -3,7 +3,7 @@ Break Through Tech AI Studio | Fall 2026
 
 An AI-powered first-pass software compliance auditing system that evaluates software requirements against NASA NPR 7150.2D and provides supporting regulatory evidence for each verdict.
 
-[Live Application Demo](https://breakthroughtech-compliance-copilot.vercel.app/)
+**[Live Application Demo](https://breakthroughtech-compliance-copilot.vercel.app/)**
 
 ## Tool-calling agent
 
