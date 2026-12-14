@@ -43,42 +43,42 @@ Requirements: Python 3.10 or newer, Git, and pip. A GPU is recommended for local
 
 1. Clone the repository:
 
-git clone https://github.com/Break-Through-Tech/Aerospace-1C-compliance-copilot.git
+  git clone https://github.com/Break-Through-Tech/Aerospace-1C-compliance-copilot.git
 
 2. Navigate to the repository:
 
-cd Aerospace-1C-compliance-copilot
+  cd Aerospace-1C-compliance-copilot
 
 3. Create a virtual environment:
 
-python -m venv .venv-rag
+  python -m venv .venv-rag
 
 4. Activate the environment:
 
-macOS/Linux: source .venv-rag/bin/activate
+  macOS/Linux: source .venv-rag/bin/activate
 
-Windows: .venv-rag\Scripts\activate.bat
+  Windows: .venv-rag\Scripts\activate.bat
 
 5. Install dependencies:
 
-pip install -r requirements.txt
+  pip install -r requirements.txt
 
 6. Access the regulatory and benchmark datasets in the data directory. Required model weights are downloaded during initial local execution.
 
 7. Run the RAG baseline:
 
-python scripts/run_rag_demo.py
+  python scripts/run_rag_demo.py
 
 8. Run the tool-calling agent:
 
-python scripts/run_agent_demo.py
+  python scripts/run_agent_demo.py
 
 ### **Demonstration Notebooks**
 
 Open the following notebooks in Jupyter and follow their setup instructions:
 
-- RAG Audit Demo
-- Agent Audit Demo
+- [RAG Audit Demo](https://github.com/Break-Through-Tech/Aerospace-1C-compliance-copilot/blob/main/notebooks/RAG_Audit_Demo.ipynb)
+- [Agent Audit Demo](https://github.com/Break-Through-Tech/Aerospace-1C-compliance-copilot/blob/main/notebooks/Agent_Audit_Demo.ipynb)
 
 Alternatively, use the [live application](https://breakthroughtech-compliance-copilot.vercel.app/) to submit a requirement, review its verdict and citations, and download the audit report without local installation.
 
