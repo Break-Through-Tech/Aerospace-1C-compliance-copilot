@@ -159,6 +159,31 @@ The project uses two approaches:
 - **RAG Baseline**: Retrieves relevant regulatory clauses, evaluates the software requirement using a language model, and generates a validated compliance verdict with citations.
 - **Tool-Calling Agent**: Dynamically selects retrieval, requirement-checking, and gap-logging tools to perform compliance audits.
 
+### **Models and Tools**
+
+| Technology | Purpose and Justification |
+| --- | --- |
+| MiniLM | Efficient semantic representation of regulatory text |
+| FAISS | Fast similarity-based clause retrieval |
+| Qwen3-4B | Local language model inference without an API key |
+| Claude Haiku 5.5 | Hosted language model inference |
+| Pydantic | Structured output validation |
+
+RAG was selected to ground model responses in regulatory evidence, while the agent was developed to explore more flexible auditing workflows.
+
+### **Feature Representation, Tuning and Evaluation**
+
+Traditional feature selection and model training were not applicable because the project uses pretrained models. Instead, textual requirements were represented through semantic embeddings.
+
+Optimization focused on text normalization, prompt refinement, model selection, and increasing retrieved candidates from five to ten.
+
+The final evaluation used 50 synthetic requirements with known answers. Expected answers were excluded from model inputs. Because these examples informed development, the results represent development-benchmark performance rather than independent test performance.
+
+### **Application Architecture**
+
+The deployed application uses Next.js for the frontend, FastAPI for the backend, MiniLM with ONNX for retrieval, Claude for hosted inference, and PostgreSQL for storing audit results.
+
+Sources: RAG Pipeline, Agent Documentation, and Aerospace 1C Final Presentation.
 
 ---
 
