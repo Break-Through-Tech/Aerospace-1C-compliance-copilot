@@ -43,7 +43,17 @@ Run the structured requirement audit with `python scripts/run_rag_demo.py` after
 
 [Launch Compliance Copilot](https://breakthroughtech-compliance-copilot.vercel.app/)
 
-## **Local Setup**
+### **Local Setup**
+| Directory | Purpose |
+| --- | --- |
+| `compliance_copilot/` | Core auditing and retrieval implementation |
+| `data/` | Regulatory and benchmark datasets |
+| `docs/` | Technical documentation |
+| `notebooks/` | Demonstration notebooks |
+| `outputs/` | Audit results and evaluation reports |
+| `research/` | Project research |
+| `scripts/` | Execution and evaluation scripts |
+| `tests/` | Automated tests |
 
 Requirements: Python 3.10 or newer, Git, and pip. A GPU is recommended for local model inference.
 
