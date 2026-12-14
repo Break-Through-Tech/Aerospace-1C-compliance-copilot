@@ -100,23 +100,11 @@ To perform a compliance audit:
 
 ## 🏗️ **Project Overview**
 
-Compliance Copilot was developed by the Aerospace 1C team as part of the Fall 2026 Break Through Tech AI Studio program.
+Compliance Copilot was developed as part of the Break Through Tech AI Studio program to address software compliance auditing in aerospace engineering.
 
-Software compliance auditing in aerospace requires experienced engineers to manually review software requirements against regulatory standards. This process can be time-consuming, difficult to scale, and dependent on the availability of experienced reviewers. In safety-critical environments, overlooked compliance gaps can also introduce significant risks.
+The project's objective is to automate first-pass compliance reviews against NASA NPR 7150.2D. The system retrieves relevant regulatory clauses and classifies software requirements as Meets, Partial, or Gap, providing supporting reasoning and citations.
 
-Our objective was to develop an AI-powered system that automates the first pass of software compliance auditing against NASA NPR 7150.2D. The system retrieves relevant regulatory clauses, evaluates software requirements, and classifies them as Meets, Partial, or Gap while providing supporting evidence.
-
-Compliance Copilot consists of four main components:
-
-Regulatory Clause Library: A structured collection of 130 mandatory NASA software engineering requirements.
-
-Semantic Search: An embedding-based retrieval system that identifies relevant clauses based on meaning rather than exact keywords.
-
-AI Auditor: A RAG baseline and tool-calling agent that evaluate requirements and generate evidence-based compliance verdicts.
-
-Web Application: An interactive browser-based platform that allows users to submit requirements, review findings, access regulatory citations, and revisit previous audits.
-
-The system aims to reduce manual review efforts, improve consistency, and help engineers identify potential compliance gaps earlier in development. It is designed to assist human reviewers rather than replace professional compliance assessments.
+Manual compliance reviews can be time-consuming and difficult to scale. Compliance Copilot aims to reduce repetitive review tasks, identify potential gaps earlier, and improve consistency and traceability. It is designed to support human reviewers rather than replace professional engineering judgment.
 
 ---
 
