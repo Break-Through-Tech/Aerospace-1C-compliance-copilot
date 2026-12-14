@@ -197,13 +197,19 @@ The deployed application uses Next.js for the frontend, FastAPI for the backend,
 | [compare_retrieval.py](scripts/compare_retrieval.py) | Compares retrieval performance before and after normalization. |
 | [compliance_copilot/](compliance_copilot/) | Contains the core auditing implementation. |
 
+---
+
 ## 📈 **Results & Key Findings**
 
-**You might consider describing the following (as applicable):**
+The final RAG pipeline was evaluated using Qwen3-4B on 50 synthetic software requirements.
 
-* Performance metrics (e.g., Accuracy, F1 score, RMSE)
-* How your model performed
-* Insights from evaluating model fairness
+| Metric | Result |
+| --- | --- |
+| Clause retrieval accuracy | 50/50 (100%) |
+| Citation accuracy | 48/50 (96%) |
+| Compliance verdict accuracy | 37/50 (74%) |
+| Gap detection F1-score | 0.81 |
+| Partial compliance recall | 1/10 (10%) |
 
 **Potential visualizations to include:**
 
