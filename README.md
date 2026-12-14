@@ -113,11 +113,11 @@ Manual compliance reviews can be time-consuming and difficult to scale. Complian
 
 The regulatory dataset contains clause identifiers, text, and source references. The benchmark contains requirement IDs, descriptions, expected clauses, and compliance verdicts.
 
-## **Preprocessing**
+### **Preprocessing**
 
 The team extracted regulatory clauses, normalized 20 inconsistent identifiers, restored three incomplete clauses, and cleaned repeated terminology that affected retrieval. MiniLM was used to generate 384-dimensional embeddings, which were indexed using FAISS.
 
-## **Exploratory Data Analysis**
+### **Exploratory Data Analysis**
 
 **Figure 1: Benchmark Label Distribution**
 
@@ -131,7 +131,7 @@ The benchmark contains 28 Meets (56%), 10 Partial (20%), and 12 Gap (24%) requir
 
 The benchmark covers 44 of 130 regulatory clauses (33.8%), limiting conclusions about performance across the entire regulatory library.
 
-## **Challenges and Assumptions**
+### **Challenges and Assumptions**
 
 Complex PDF formatting, inconsistent identifiers, repeated terminology, and clauses containing multiple obligations created preprocessing and classification challenges. The benchmark is synthetic and relatively small, and its expected labels are assumed to provide an appropriate evaluation reference.
 
