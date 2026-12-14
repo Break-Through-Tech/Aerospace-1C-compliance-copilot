@@ -256,9 +256,17 @@ This project is licensed under the MIT License.
 
 ---
 
-## 📄 **References** (Optional but encouraged)
+## 📄 **References**
 
-Cite relevant papers, articles, or resources that supported your project.
+- [NASA NPR 7150.2D – Software Engineering Requirements](https://nodis3.gsfc.nasa.gov/displayDir.cfm?Internal_ID=N_PR_7150_002D_&page_name=main&search_term=software%20engineering)
+- [Qwen3-4B Model Documentation](https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507)
+- [Sentence Transformers](https://www.sbert.net/)
+- [FAISS Documentation](https://github.com/facebookresearch/faiss)
+- [RAG Pipeline Documentation](https://github.com/Break-Through-Tech/Aerospace-1C-compliance-copilot/blob/main/docs/rag-pipeline.md)
+- [Agent Documentation](https://github.com/Break-Through-Tech/Aerospace-1C-compliance-copilot/blob/main/docs/agent-wrapper.md)
+- [RAG Quality Check](https://github.com/Break-Through-Tech/Aerospace-1C-compliance-copilot/blob/main/docs/rag-quality-check.md)
+- Aerospace 1C. (2026). Compliance Copilot Final Presentation. Break Through Tech AI Studio.
+
 
 ---
 
