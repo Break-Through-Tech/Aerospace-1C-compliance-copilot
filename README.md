@@ -111,7 +111,31 @@ Manual compliance reviews can be time-consuming and difficult to scale. Complian
 ## 📊 **Data Exploration**
 **Potential visualizations to include:**
 
-* Plots, charts, heatmaps, feature visualizations, sample dataset images
+The regulatory dataset contains clause identifiers, text, and source references. The benchmark contains requirement IDs, descriptions, expected clauses, and compliance verdicts.
+
+## **Preprocessing**
+
+The team extracted regulatory clauses, normalized 20 inconsistent identifiers, restored three incomplete clauses, and cleaned repeated terminology that affected retrieval. MiniLM was used to generate 384-dimensional embeddings, which were indexed using FAISS.
+
+## **Exploratory Data Analysis**
+
+**Figure 1: Benchmark Label Distribution**
+
+<img width="781" height="335" alt="Screen Shot 2026-12-13 at 8 39 44 PM" src="https://github.com/user-attachments/assets/afaf3cf1-1137-4319-a136-fb8e3fefc0c4" />
+
+The benchmark contains 28 Meets (56%), 10 Partial (20%), and 12 Gap (24%) requirements. The unequal distribution highlights the importance of evaluating individual compliance categories rather than relying solely on overall accuracy.
+
+**Figure 2: Regulatory Clause Coverage**
+
+<img width="727" height="402" alt="Screen Shot 2026-12-13 at 8 37 42 PM" src="https://github.com/user-attachments/assets/01c04997-c03e-4a21-950b-f1917c9f3e33" />
+
+The benchmark covers 44 of 130 regulatory clauses (33.8%), limiting conclusions about performance across the entire regulatory library.
+
+## **Challenges and Assumptions**
+
+Complex PDF formatting, inconsistent identifiers, repeated terminology, and clauses containing multiple obligations created preprocessing and classification challenges. The benchmark is synthetic and relatively small, and its expected labels are assumed to provide an appropriate evaluation reference.
+
+**Sources**: NASA NPR 7150.2D, Data Directory, RAG Quality Check, and Aerospace 1C Final Presentation.
 
 ---
 
