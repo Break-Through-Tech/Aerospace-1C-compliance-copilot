@@ -5,15 +5,6 @@ An AI-powered first-pass software compliance auditing system that evaluates soft
 
 **[Live Application Demo](https://breakthroughtech-compliance-copilot.vercel.app/)**
 
-## Tool-calling agent
-
-Run `python scripts/run_agent_demo.py` to audit benchmark requirements through model-selected retrieval, checking, and gap-logging tools. See [the agent contract and run instructions](docs/agent-wrapper.md) and [the demonstration notebook](notebooks/Agent_Audit_Demo.ipynb). The agent reuses the validated baseline and exports compatible results plus tool traces.
-
-## RAG audit baseline
-
-Run the structured requirement audit with `python scripts/run_rag_demo.py` after installing `requirements.txt` in Python 3.10 or newer. See [setup, output schema, and validation](docs/rag-pipeline.md) and the [demonstration notebook](notebooks/RAG_Audit_Demo.ipynb). Measured results and remaining errors are in the [quality check](docs/rag-quality-check.md).
-
-
 ---
 
 ### 👥 **Team Members**
@@ -27,6 +18,7 @@ Run the structured requirement audit with `python scripts/run_rag_demo.py` after
 | Shahreen Chowdhury| @ShahreenC   |   Conducted benchmark evaluation research, developed a validation script to compare Baseline and Agent requirement IDs, and supported benchmark testing and troubleshooting.| 
 | Meryum Sohail    | @MeryumSohail |  Co-developed the 50-requirement benchmark based on NASA NPR 7150.2D standards. Conducted research, supported model evaluation and comparison of the baseline RAG pipeline and tool-calling agent, and contributed to technical documentation and final presentation development.                                                                     |
 | Garima Chauhan   | @garimac921   | Co-built the 50-requirement benchmark (28 Meets, 10 Partial, 12 Gap across 44 NPR 7150.2D clauses) and the precision/recall harness for clause retrieval and gap detection. Generated the JSON/Markdown gap reports: the final pipeline retrieved the correct clause for 50/50 requirements and matched expert verdicts on 37/50 (74%). Led error analysis of the 13 misses, which were all reasoning errors at the Partial boundary, including 5 false passes.                                                            |
+Challenge Advisor: Elizabeth Parnell
 
 ---
 
