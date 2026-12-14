@@ -184,9 +184,18 @@ The final evaluation used 50 synthetic requirements with known answers. Expected
 
 The deployed application uses Next.js for the frontend, FastAPI for the backend, MiniLM with ONNX for retrieval, Claude for hosted inference, and PostgreSQL for storing audit results.
 
-Sources: RAG Pipeline, Agent Documentation, and Aerospace 1C Final Presentation.
+**Sources**: RAG Pipeline, Agent Documentation, and Aerospace 1C Final Presentation.
 
 ---
+
+## 💻 Code Highlights
+| File | Description |
+| --- | --- |
+| [run_rag_demo.py](scripts/run_rag_demo.py) | Executes the RAG auditing pipeline. |
+| [run_agent_demo.py](scripts/run_agent_demo.py) | Executes the tool-calling agent and records tool traces. |
+| [summarize_rag_run.py](scripts/summarize_rag_run.py) | Calculates benchmark evaluation metrics. |
+| [compare_retrieval.py](scripts/compare_retrieval.py) | Compares retrieval performance before and after normalization. |
+| [compliance_copilot/](compliance_copilot/) | Contains the core auditing implementation. |
 
 ## 📈 **Results & Key Findings**
 
