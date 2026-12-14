@@ -119,8 +119,11 @@ Manual compliance reviews can be time-consuming and difficult to scale. Complian
 ---
 
 ## 📊 **Data Exploration**
-**Potential visualizations to include:**
 
+| Dataset | Source | Size | Format |
+| --- | --- | --- | --- |
+| Regulatory clause library | NASA NPR 7150.2D | 130 mandatory clauses | PDF converted into structured textual records |
+| Synthetic benchmark | Team-developed | 50 requirements covering 44 regulatory clauses | Structured, labeled textual requirements |
 The regulatory dataset contains clause identifiers, text, and source references. The benchmark contains requirement IDs, descriptions, expected clauses, and compliance verdicts.
 
 ### **Preprocessing**
