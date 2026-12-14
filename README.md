@@ -9,8 +9,6 @@ An AI-powered first-pass software compliance auditing system that evaluates soft
 
 ### 👥 **Team Members**
 
-**Example:**
-
 | Name             | GitHub Handle | Contribution                                                             |
 |------------------|---------------|--------------------------------------------------------------------------|
 | Alan Guo         | @weihaog1     | Built the RAG audit pipeline and tool-calling compliance agent, implemented benchmark validation and citation verification, and developed and deployed the full-stack Compliance Copilot web application with interactive audits, source citations, audit history, and downloadable reports. |
@@ -129,7 +127,7 @@ The benchmark contains 28 Meets (56%), 10 Partial (20%), and 12 Gap (24%) requir
 
 **Figure 2: Regulatory Clause Coverage**
 
-<img width="727" height="402" alt="Screen Shot 2026-12-13 at 8 37 42 PM" src="https://github.com/user-attachments/assets/01c04997-c03e-4a21-950b-f1917c9f3e33" />
+<img width="783" height="433" alt="Screen Shot 2026-12-13 at 9 40 21 PM" src="https://github.com/user-attachments/assets/05d7b61b-fad7-4416-b107-086eab4c1b8d" />
 
 The benchmark covers 44 of 130 regulatory clauses (33.8%), limiting conclusions about performance across the entire regulatory library.
 
