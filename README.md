@@ -83,7 +83,7 @@ python scripts/run_rag_demo.py
 
 python scripts/run_agent_demo.py
 
-## **Demonstration Notebooks**
+### **Demonstration Notebooks**
 
 Open the following notebooks in Jupyter and follow their setup instructions:
 
