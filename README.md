@@ -38,16 +38,6 @@ Access the deployed application here:
 [Launch Compliance Copilot](https://breakthroughtech-compliance-copilot.vercel.app/)
 
 ### **Local Setup**
-| Directory | Purpose |
-| --- | --- |
-| `compliance_copilot/` | Core auditing and retrieval implementation |
-| `data/` | Regulatory and benchmark datasets |
-| `docs/` | Technical documentation |
-| `notebooks/` | Demonstration notebooks |
-| `outputs/` | Audit results and evaluation reports |
-| `research/` | Project research |
-| `scripts/` | Execution and evaluation scripts |
-| `tests/` | Automated tests |
 
 Requirements: Python 3.10 or newer, Git, and pip. A GPU is recommended for local model inference.
 
@@ -92,13 +82,17 @@ Open the following notebooks in Jupyter and follow their setup instructions:
 
 Alternatively, use the [live application](https://breakthroughtech-compliance-copilot.vercel.app/) to submit a requirement, review its verdict and citations, and download the audit report without local installation.
 
-To perform a compliance audit:
-
-* Enter a software requirement or select an existing example.
-* Run the compliance audit.
-* Review the compliance verdict and supporting reasoning.
-* Examine the cited NASA regulatory clause.
-* Download the audit report or revisit previous audits through the History page.
+### **Repository Structure**
+| Directory | Purpose |
+| --- | --- |
+| `compliance_copilot/` | Core auditing and retrieval implementation |
+| `data/` | Regulatory and benchmark datasets |
+| `docs/` | Technical documentation |
+| `notebooks/` | Demonstration notebooks |
+| `outputs/` | Audit results and evaluation reports |
+| `research/` | Project research |
+| `scripts/` | Execution and evaluation scripts |
+| `tests/` | Automated tests |
 
 ---
 
