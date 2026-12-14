@@ -24,7 +24,6 @@ Challenge Advisor: Elizabeth Parnell
 ---
 
 ## 🎯 **Project Highlights**
-
 - Developed a compliance auditing system using Retrieval-Augmented Generation (RAG) and a tool-calling agent.
 - Processed 130 NASA regulatory clauses and developed a benchmark of 50 synthetic software requirements.
 - Achieved 100% clause retrieval accuracy, 96% citation accuracy, 74% verdict accuracy, and a gap detection F1-score of 0.81.
@@ -34,6 +33,8 @@ Challenge Advisor: Elizabeth Parnell
 
 ## 👩🏽‍💻 **Setup and Installation**
 
+### **Live Application**
+Access the deployed application here:
 [Launch Compliance Copilot](https://breakthroughtech-compliance-copilot.vercel.app/)
 
 ### **Local Setup**
