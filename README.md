@@ -108,8 +108,7 @@ Manual compliance reviews can be time-consuming and difficult to scale. Complian
 
 ---
 
- like ""
-
+## 📊 **Data Exploration**
 **Potential visualizations to include:**
 
 * Plots, charts, heatmaps, feature visualizations, sample dataset images
@@ -118,11 +117,10 @@ Manual compliance reviews can be time-consuming and difficult to scale. Complian
 
 ## 🧠 **Model Development**
 
-**You might consider describing the following (as applicable):**
+The project uses two approaches:
 
-* Model(s) used (e.g., CNN with transfer learning, regression models)
-* Feature selection and Hyperparameter tuning strategies
-* Training setup (e.g., % of data for training/validation, evaluation metric, baseline performance)
+- RAG Baseline: Retrieves relevant regulatory clauses, evaluates the software requirement using a language model, and generates a validated compliance verdict with citations.
+- Tool-Calling Agent: Dynamically selects retrieval, requirement-checking, and gap-logging tools to perform compliance audits.
 
 
 ---
