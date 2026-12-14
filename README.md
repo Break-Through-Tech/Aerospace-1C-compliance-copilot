@@ -119,8 +119,8 @@ Manual compliance reviews can be time-consuming and difficult to scale. Complian
 
 The project uses two approaches:
 
-- RAG Baseline: Retrieves relevant regulatory clauses, evaluates the software requirement using a language model, and generates a validated compliance verdict with citations.
-- Tool-Calling Agent: Dynamically selects retrieval, requirement-checking, and gap-logging tools to perform compliance audits.
+**- RAG Baseline**: Retrieves relevant regulatory clauses, evaluates the software requirement using a language model, and generates a validated compliance verdict with citations.
+**- Tool-Calling Agent**: Dynamically selects retrieval, requirement-checking, and gap-logging tools to perform compliance audits.
 
 
 ---
