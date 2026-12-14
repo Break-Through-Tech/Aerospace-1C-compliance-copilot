@@ -211,9 +211,28 @@ The final RAG pipeline was evaluated using Qwen3-4B on 50 synthetic software req
 | Gap detection F1-score | 0.81 |
 | Partial compliance recall | 1/10 (10%) |
 
-**Potential visualizations to include:**
+The system successfully retrieved the correct regulatory clause for every benchmark requirement. However, it incorrectly classified 13 requirements, with Partial compliance being the most challenging category. Error analysis also identified five false passes.
 
-* Confusion matrix, precision-recall curve, feature importance plot, prediction distribution, outputs from fairness or explainability tools
+These results indicate that compliance reasoning remains a greater challenge than regulatory retrieval.
+
+Demographic fairness metrics were not applicable because the dataset evaluates software requirements rather than individuals. Instead, evaluation focused on consistency across compliance categories and evidence traceability.
+
+The hosted application uses Claude Haiku 5.5, while these benchmark results were measured using Qwen3-4B.
+
+**Sources**:
+
+- RAG Quality Check
+- Final Benchmark Results
+- Aerospace 1C Final Presentation, evaluation slide.
+
+---
+## 💬 **Discussion and Reflection**
+
+Regulatory preprocessing and semantic retrieval worked well, resulting in strong retrieval and citation performance. Structured validation also improved the transparency of audit outputs.
+
+However, the model struggled to identify Partial compliance because regulatory clauses can contain multiple mandatory obligations. Retrieving the correct clause did not always guarantee correct interpretation.
+
+The project demonstrated the importance of data quality, detailed benchmark evaluation, error analysis, and human oversight when developing AI systems for safety-critical applications.
 
 ---
 
