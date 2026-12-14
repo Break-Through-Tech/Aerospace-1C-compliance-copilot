@@ -221,8 +221,8 @@ The hosted application uses Claude Haiku 5.5, while these benchmark results were
 
 **Sources**:
 
-- RAG Quality Check
-- Final Benchmark Results
+- [RAG Quality Check](https://github.com/Break-Through-Tech/Aerospace-1C-compliance-copilot/blob/main/docs/rag-quality-check.md)
+- [Final Benchmark Results](https://github.com/Break-Through-Tech/Aerospace-1C-compliance-copilot/blob/main/outputs/rag/audit-results.json)
 - Aerospace 1C Final Presentation, evaluation slide.
 
 ---
