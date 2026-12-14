@@ -238,11 +238,12 @@ The project demonstrated the importance of data quality, detailed benchmark eval
 
 ## 🚀 **Next Steps**
 
-**You might consider addressing the following (as applicable):**
-
-* What are some of the limitations of your model?
-* What would you do differently with more time/resources?
-* What additional datasets or techniques would you explore?
+- Improve Partial compliance classification by evaluating individual regulatory obligations.
+- Refine prompts and validation methods to reduce false passes.
+- Expand the benchmark using more diverse and real-world software requirements.
+- Develop an independent test dataset to evaluate generalization.
+- Explore alternative language models, hybrid retrieval, and improved reranking.
+- Conduct further controlled comparisons between the Baseline and Agent.
 
 ---
 
